@@ -1,0 +1,30 @@
+# Build output
+build/
+build-*/
+cmake-build/
+CMakeFiles/
+CMakeCache.txt
+
+# Compiled executables and objects
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# IDE/editor files
+.vscode/
+*.code-workspace
+
+# Generated captures and reports
+filtered_output.pcap
+output.pcap
+*.log
+*.csv
+
+# OS files
+Thumbs.db
+.DS_Store
